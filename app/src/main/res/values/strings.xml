@@ -1,0 +1,85 @@
+<resources>
+    <string name="app_name">نينجا الفواكه</string>
+    <string name="app_subtitle">تقطيع فواكه حركي بالذكاء الاصطناعي</string>
+    <string name="game_title">نينجا الفواكه الحركية</string>
+    <string name="game_title_en">MOTION NINJA</string>
+
+    <!-- Actions -->
+    <string name="start_game">ابدأ التقطيع</string>
+    <string name="play_again">العب مجدداً</string>
+    <string name="return_menu">القائمة الرئيسية</string>
+    <string name="resume">استئناف</string>
+    <string name="restart">إعادة الجولة</string>
+    <string name="settings">الإعدادات</string>
+    <string name="close">إغلاق</string>
+    <string name="grant_camera">تفعيل الكاميرا</string>
+    <string name="open_settings">فتح إعدادات التطبيق</string>
+    <string name="use_touch_mode">اللعب بوضع اللمس</string>
+    <string name="switch_to_camera">التبديل للكاميرا</string>
+    <string name="switch_camera_lens">تبديل الكاميرا</string>
+    <string name="toggle_sound">الصوت</string>
+    <string name="pause">إيقاف مؤقت</string>
+
+    <!-- Modes -->
+    <string name="mode_classic">الكلاسيك</string>
+    <string name="mode_classic_desc">3 أرواح · تجنّب القنابل والسقوط</string>
+    <string name="mode_time_attack">التحدي الزمني</string>
+    <string name="mode_time_attack_desc">60 ثانية · كومبو مضاعف</string>
+    <string name="mode_zen">التدريب الحر</string>
+    <string name="mode_zen_desc">بدون قنابل · مثالي للإحماء</string>
+
+    <!-- Blades -->
+    <string name="blade_cyan">نيون سماوي</string>
+    <string name="blade_plasma">بلازما قرمزية</string>
+    <string name="blade_emerald">ريح زمردية</string>
+    <string name="blade_solar">لهب ذهبي</string>
+    <string name="choose_blade">اختر النصل</string>
+    <string name="choose_mode">اختر الطور</string>
+
+    <!-- HUD & Status -->
+    <string name="score_label">النقاط</string>
+    <string name="best_label">أعلى رقم</string>
+    <string name="combo_label">كومبو</string>
+    <string name="time_label">الوقت</string>
+    <string name="accuracy_label">الدقة</string>
+    <string name="sliced_label">المقطوعة</string>
+    <string name="max_combo_label">أعلى كومبو</string>
+    <string name="new_record">رقم قياسي جديد!</string>
+    <string name="game_over">انتهت الجولة</string>
+    <string name="paused_title">إيقاف مؤقت</string>
+    <string name="freeze_active">تجميد الزمن!</string>
+    <string name="frenzy_active">جنون النقاط ×2</string>
+    <string name="go_shout">انطلق!</string>
+
+    <!-- Tracking status -->
+    <string name="status_both_hands">اليدان نشطتان</string>
+    <string name="status_one_hand">يد واحدة نشطة</string>
+    <string name="status_no_person">قف أمام الكاميرا</string>
+    <string name="status_too_close">ابتعد قليلاً عن الكاميرا</string>
+    <string name="status_too_dark">الإضاءة منخفضة</string>
+    <string name="status_touch_mode">وضع اللمس الاحتياطي</string>
+    <string name="status_camera_error">الكاميرا غير متاحة</string>
+
+    <!-- Permission screen -->
+    <string name="perm_title">تتبع الحركة بالكاميرا</string>
+    <string name="perm_body">تستخدم نينجا الفواكه الكاميرا لتتبع حركة يديك في الزمن الحقيقي على الجهاز فقط بدون إرسال أي صور. يمكنك أيضاً اللعب مباشرة بوضع اللمس أو الماوس أو الريموت.</string>
+    <string name="perm_denied_hint">تم رفض صلاحية الكاميرا. فعّلها من إعدادات التطبيق للعب الحركي أو استخدم وضع اللمس الآن.</string>
+    <string name="perm_no_camera_hint">لم يتم العثور على كاميرا متاحة على هذا الجهاز. تم تفعيل وضع اللمس والتحكم الاحتياطي تلقائياً.</string>
+
+    <!-- Settings -->
+    <string name="setting_sensitivity">حساسية التقطيع</string>
+    <string name="setting_mirror">انعكاس أفقي (مرآة)</string>
+    <string name="setting_front_camera">الكاميرا الأمامية</string>
+    <string name="setting_reduced_effects">تقليل المؤثرات البصرية</string>
+    <string name="setting_sound">المؤثرات الصوتية</string>
+    <string name="setting_touch_fallback">وضع اللمس / الريموت</string>
+    <string name="touch_hint">اسحب إصبعك أو حرّك المؤشر للتقطيع</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_lives">الأرواح المتبقية</string>
+    <string name="cd_pause_button">إيقاف اللعبة مؤقتاً</string>
+    <string name="cd_settings_button">فتح الإعدادات</string>
+    <string name="cd_camera_switch">تبديل الكاميرا الأمامية والخلفية</string>
+    <string name="cd_sound_toggle">تبديل الصوت</string>
+    <string name="cd_menu_backdrop">خلفية نينجا الفواكه</string>
+</resources>

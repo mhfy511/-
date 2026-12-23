@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="neon_void">#080B14</color>
+    <color name="neon_surface">#11172A</color>
+    <color name="neon_cyan">#00F0FF</color>
+    <color name="neon_magenta">#FF2E88</color>
+    <color name="neon_gold">#FFB800</color>
+    <color name="neon_lime">#39FF14</color>
+    <color name="neon_danger">#FF3D3D</color>
+</resources>

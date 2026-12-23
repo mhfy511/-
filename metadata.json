@@ -1,0 +1,10 @@
+{
+  "name": "Motion Ninja",
+  "description": "نينجا الفواكه الحركية — لعبة تقطيع فواكه حركية بالذكاء الاصطناعي وتقنية تتبع الجسم عبر الكاميرا",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
